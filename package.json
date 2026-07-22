@@ -17,7 +17,7 @@
     "mailgun-js": "^0.22.0",
     "node-json-db": "^2.1.4",
     "node-persist": "^3.1.0",
-    "nodemon": "^2.0.20",
+    "nodemon": "^3.1.14",
     "simple-json-db": "^2.0.0"
   }
 }
